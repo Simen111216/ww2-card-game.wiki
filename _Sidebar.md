@@ -1,0 +1,4 @@
+- [🏠 首页](Home)
+- [📖 基础规则](Game-Rules)
+- [🎖️ 阵营与单位](Factions)
+- [⭐ 历史军校与高级卡牌](Advanced-Cards)
